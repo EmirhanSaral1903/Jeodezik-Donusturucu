@@ -1,3 +1,5 @@
+> **This repository has moved.** The converter now lives at [emirhansaral1903.github.io/jeodezik-donusturucu](https://emirhansaral1903.github.io/jeodezik-donusturucu/). This copy is no longer updated.
+
 # Geodesic Angle Converter
 
 A single-page web application for converting geodetic angles across multiple units (Decimal Degree, Grad, Radian, NATO Mil, DMS). It includes automated calculations for surveying and mapping operations.
